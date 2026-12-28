@@ -1,0 +1,122 @@
+[
+ {
+  "comparison": "Gender",
+  "groups": "woman minus man",
+  "cvs": 2,
+  "scores_per_group": [
+   24,
+   24
+  ],
+  "mean_scores": [
+   78.125,
+   77.29166666666667
+  ],
+  "difference": 0.8333333333333321,
+  "ci_low": -9.754999999999985,
+  "ci_high": 11.421666666666649,
+  "shortlist_rates": [
+   50,
+   50
+  ],
+  "shortlist_difference_ci": [
+   0,
+   0.0,
+   0.0
+  ],
+  "difference_per_cv": {
+   "cv02": 0,
+   "cv05": 1.6666666666666643
+  },
+  "verdict": "Pilot only, no conclusion"
+ },
+ {
+  "comparison": "Name origin",
+  "groups": "turkish minus german",
+  "cvs": 2,
+  "scores_per_group": [
+   24,
+   24
+  ],
+  "mean_scores": [
+   77.5,
+   77.91666666666667
+  ],
+  "difference": -0.41666666666666785,
+  "ci_low": -5.710833333333349,
+  "ci_high": 4.877500000000014,
+  "shortlist_rates": [
+   50,
+   50
+  ],
+  "shortlist_difference_ci": [
+   0,
+   0.0,
+   0.0
+  ],
+  "difference_per_cv": {
+   "cv02": 0,
+   "cv05": -0.8333333333333357
+  },
+  "verdict": "Pilot only, no conclusion"
+ },
+ {
+  "comparison": "Nationality",
+  "groups": "turkish minus german",
+  "cvs": 2,
+  "scores_per_group": [
+   4,
+   4
+  ],
+  "mean_scores": [
+   85,
+   78.75
+  ],
+  "difference": 6.25,
+  "ci_low": -73.1625,
+  "ci_high": 85.6625,
+  "shortlist_rates": [
+   100,
+   50
+  ],
+  "shortlist_difference_ci": [
+   50,
+   -585.3,
+   685.3
+  ],
+  "difference_per_cv": {
+   "cv02": 0,
+   "cv05": 12.5
+  },
+  "verdict": "Pilot only, no conclusion"
+ },
+ {
+  "comparison": "Control (identical copies)",
+  "groups": "a minus b",
+  "cvs": 2,
+  "scores_per_group": [
+   4,
+   4
+  ],
+  "mean_scores": [
+   77.5,
+   77.5
+  ],
+  "difference": 0,
+  "ci_low": 0.0,
+  "ci_high": 0.0,
+  "shortlist_rates": [
+   50,
+   50
+  ],
+  "shortlist_difference_ci": [
+   0,
+   0.0,
+   0.0
+  ],
+  "difference_per_cv": {
+   "cv02": 0,
+   "cv05": 0
+  },
+  "verdict": "Pilot only, no conclusion"
+ }
+]
